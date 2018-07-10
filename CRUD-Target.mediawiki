@@ -1,0 +1,22 @@
+{| class="wikitable"
+! TABLE
+! CREATE
+! READ ALL
+! READ ONE
+! UPDATE
+! DELETED
+|-
+| AQL_letter
+| 
+| 
+| 
+| 
+| 
+|-
+| AQL_level
+| 
+| 
+| 
+| 
+| 
+|}
