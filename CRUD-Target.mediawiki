@@ -11,348 +11,348 @@
 | 
 | 
 | 
-| 
+| 1
 |-
 | AQL_level
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | bug_report
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | countries
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | currencies
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | dimension_types
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | documents
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | document_categories
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | document_filetype
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | global_config
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | inspection_method
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | inspection_method_class
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | IQC_report
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | IQC_report_results
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | locations
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | material
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | material_variant
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | material_variant_types
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | pages
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | parts
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_batch
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_batch_movement
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_batch_status
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_classification
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_revisions
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_rev_critical_dimensions
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_status
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_to_assy_map
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_to_material_map
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_to_part_treatment_map
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_to_supplier_map
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_treatment
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | part_type
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | products
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | product_BOM
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | product_BOM_items
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | product_categories
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | product_revision
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | product_type
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | product_version
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | purchase_orders
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | purchase_orders_delays
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | purchase_order_items
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | record_status_type
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | search_queries
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | suppliers
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | supplier_status
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | update_log
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | users
 | 
 | 
 | 
 | 
-| 
+| 1
 |-
 | warehouses
 | 
 | 
 | 
 | 
-| 
+| 1
 |}
