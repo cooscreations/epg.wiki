@@ -19,4 +19,335 @@
 | 
 | 
 | 
+|-
+| bug_report
+| 
+| 
+| 
+| 
+| 
+|-
+| countries
+| 
+| 
+| 
+| 
+| 
+|-
+| currencies
+| 
+| 
+| 
+| 
+| 
+|-
+| dimension_types
+| 
+| 
+| 
+| 
+| 
+|-
+| documents
+| 
+| 
+| 
+| 
+| 
+|-
+| document_categories
+| 
+| 
+| 
+| 
+| 
+|-
+| document_filetype
+| 
+| 
+| 
+| 
+| 
+|-
+| global_config
+| 
+| 
+| 
+| 
+| 
+|-
+| inspection_method
+| 
+| 
+| 
+| 
+| 
+|-
+| inspection_method_class
+| 
+| 
+| 
+| 
+| 
+|-
+| IQC_report
+| 
+| 
+| 
+| 
+| 
+|-
+| IQC_report_results
+| 
+| 
+| 
+| 
+| 
+|-
+| locations
+| 
+| 
+| 
+| 
+| 
+|-
+| material
+| 
+| 
+| 
+| 
+| 
+|-
+| material_variant
+| 
+| 
+| 
+| 
+| 
+|-
+| material_variant_types
+| 
+| 
+| 
+| 
+| 
+|-
+| pages
+| 
+| 
+| 
+| 
+| 
+|-
+| parts
+| 
+| 
+| 
+| 
+| 
+|-
+| part_batch
+| 
+| 
+| 
+| 
+| 
+|-
+| part_batch_movement
+| 
+| 
+| 
+| 
+| 
+|-
+| part_batch_status
+| 
+| 
+| 
+| 
+| 
+|-
+| part_classification
+| 
+| 
+| 
+| 
+| 
+|-
+| part_revisions
+| 
+| 
+| 
+| 
+| 
+|-
+| part_rev_critical_dimensions
+| 
+| 
+| 
+| 
+| 
+|-
+| part_status
+| 
+| 
+| 
+| 
+| 
+|-
+| part_to_assy_map
+| 
+| 
+| 
+| 
+| 
+|-
+| part_to_material_map
+| 
+| 
+| 
+| 
+| 
+|-
+| part_to_part_treatment_map
+| 
+| 
+| 
+| 
+| 
+|-
+| part_to_supplier_map
+| 
+| 
+| 
+| 
+| 
+|-
+| part_treatment
+| 
+| 
+| 
+| 
+| 
+|-
+| part_type
+| 
+| 
+| 
+| 
+| 
+|-
+| products
+| 
+| 
+| 
+| 
+| 
+|-
+| product_BOM
+| 
+| 
+| 
+| 
+| 
+|-
+| product_BOM_items
+| 
+| 
+| 
+| 
+| 
+|-
+| product_categories
+| 
+| 
+| 
+| 
+| 
+|-
+| product_revision
+| 
+| 
+| 
+| 
+| 
+|-
+| product_type
+| 
+| 
+| 
+| 
+| 
+|-
+| product_version
+| 
+| 
+| 
+| 
+| 
+|-
+| purchase_orders
+| 
+| 
+| 
+| 
+| 
+|-
+| purchase_orders_delays
+| 
+| 
+| 
+| 
+| 
+|-
+| purchase_order_items
+| 
+| 
+| 
+| 
+| 
+|-
+| record_status_type
+| 
+| 
+| 
+| 
+| 
+|-
+| search_queries
+| 
+| 
+| 
+| 
+| 
+|-
+| suppliers
+| 
+| 
+| 
+| 
+| 
+|-
+| supplier_status
+| 
+| 
+| 
+| 
+| 
+|-
+| update_log
+| 
+| 
+| 
+| 
+| 
+|-
+| users
+| 
+| 
+| 
+| 
+| 
+|-
+| warehouses
 |}
